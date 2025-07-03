@@ -1,6 +1,6 @@
 ```
 git stash
-git checkout master
+git checkout main
 git pull
 git submodule update --init
 git stash pop
